@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PULSE — фитнес-студия</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="noise"></div>
+<div class="spotlight" id="spotlight"></div>
+<div class="progress-bar" id="progressBar"></div>
+
+<div class="bg-blobs">
+  <div class="blob-wrap w1" id="w1"><div class="blob blob1"></div></div>
+  <div class="blob-wrap w2" id="w2"><div class="blob blob2"></div></div>
+  <div class="blob-wrap w3" id="w3"><div class="blob blob3"></div></div>
+</div>
+
+<header id="header">
+  <div class="container">
+    <div class="logo">PULSE</div>
+    <nav>
+      <a href="#programs">Абонементы</a>
+      <a href="#why">Почему мы</a>
+      <a href="#booking">Записаться</a>
+    </nav>
+    <a href="#booking" class="btn magnetic">Пробное занятие</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow reveal">Студия групповых тренировок</span>
+    <h1><span class="word-wrap"><span class="word" style="animation-delay:.35s">Найди</span></span> <span class="word-wrap"><span class="word" style="animation-delay:.42s">свой</span></span> <span class="word-wrap"><span class="word gradient-text" style="animation-delay:.49s">ритм</span></span></h1>
+    <p class="reveal">Групповые тренировки, которые заряжают энергией — без нудных абонементов в никуда и без давления.</p>
+    <div class="hero-actions reveal">
+      <a href="#booking" class="btn magnetic">Записаться на пробное</a>
+      <a href="#programs" class="btn-ghost magnetic">Смотреть абонементы</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>СИЛОВЫЕ <em>•</em> КАРДИО <em>•</em> ЙОГА <em>•</em> ФУНКЦИОНАЛЬНЫЙ ТРЕНИНГ <em>•</em> РАСТЯЖКА <em>•</em></span>
+    <span>СИЛОВЫЕ <em>•</em> КАРДИО <em>•</em> ЙОГА <em>•</em> ФУНКЦИОНАЛЬНЫЙ ТРЕНИНГ <em>•</em> РАСТЯЖКА <em>•</em></span>
+  </div>
+</div>
+
+<section class="section" id="programs">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Абонементы</h2>
+      <p>Выбирайте формат, который подходит именно вам</p>
+    </div>
+    <div class="grid">
+      <div class="card reveal tilt">
+        <div class="card-icon">🎟️</div>
+        <h3>Разовое занятие</h3>
+        <p>Попробуйте любую тренировку без обязательств — отличный старт.</p>
+        <div class="price">700 ₽</div>
+      </div>
+      <div class="card reveal tilt">
+        <div class="card-icon">📅</div>
+        <h3>Месячный абонемент</h3>
+        <p>Безлимитные групповые занятия в течение 30 дней.</p>
+        <div class="price">3 900 ₽</div>
+      </div>
+      <div class="card reveal tilt">
+        <div class="card-icon">🔥</div>
+        <h3>Безлимит + сауна</h3>
+        <p>Все тренировки студии плюс доступ в зону отдыха и сауну.</p>
+        <div class="price">5 900 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section stats" id="why">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="reveal"><div class="stat-num" data-target="30" data-suffix=" мин">0</div><div class="stat-label">длительность занятия</div></div>
+      <div class="reveal"><div class="stat-num" data-target="12" data-suffix="+">0</div><div class="stat-label">форматов тренировок</div></div>
+      <div class="reveal"><div class="stat-num" data-target="7" data-suffix=" дней">0</div><div class="stat-label">студия открыта без выходных</div></div>
+      <div class="reveal"><div class="stat-num" data-target="0" data-suffix="">0</div><div class="stat-label">скрытых платежей</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="booking">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Записаться на пробное занятие</h2>
+      <p>Оставьте контакты — подберём удобное время</p>
+    </div>
+    <form id="contactForm" style="max-width:480px; margin:0 auto;">
+      <div class="form-group"><label for="name">Ваше имя</label><input type="text" id="name" placeholder="Как к вам обращаться" required></div>
+      <div class="form-group"><label for="phone">Телефон</label><input type="tel" id="phone" placeholder="+7 900 000-00-00" required></div>
+      <div class="form-group"><label for="format">Интересующий формат</label><input type="text" id="format" placeholder="Например, силовая или йога"></div>
+      <button type="submit" class="btn magnetic" style="width:100%;">Записаться</button>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 PULSE Fitness — демо-сайт, сделан как портфолио-пример (тест навыка make-landing)</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
